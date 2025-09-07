@@ -1,0 +1,21 @@
+{
+	"extends": "@a33/typescript-config/nextjs.json",
+	"compilerOptions": {
+		"plugins": [
+			{
+				"name": "next"
+			}
+		],
+		"paths": {
+			"@/*": ["./*"]
+		}
+	},
+	"include": [
+		"next-env.d.ts",
+		"**/*.ts",
+		"**/*.tsx",
+		".next/types/**/*.ts",
+		"./mdx-components.tsx"
+	],
+	"exclude": ["node_modules"]
+}
